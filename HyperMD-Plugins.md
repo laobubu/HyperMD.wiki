@@ -12,8 +12,8 @@ Note that some plugins might require further configuring (they are marked with �
 
 | ⭐ | **Highly Recommended**  |
 |:----|:----|
-| 🧓 | **Support Plain Browser Env**  You can even use it without module loader or requirejs |
-| 🔧 | **Need Configuring** Please visit its homepage, or read its README. |
+| 🧓 | **Support Plain Browser Env**:  You can even use it without module loader or requirejs |
+| 🔧 | **Need Configuring**: Please visit its homepage, or read its README. |
 
 ## Math Formula
 
