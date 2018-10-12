@@ -1,21 +1,43 @@
 HyperMD Plugins (aka. PowerPacks)
 
+
+- [How to Use?](#how-to-use)
+- [**Plugin List**](#plugin-list)
+  - [Math Formula](#math-formula)
+- [More...](#more)
+
+-----
+
 ## How to Use?
 
 Easy! Load plugins before creating your editor.
 
 - **for webpack / parcel bundlers**: `import "hypermd-xxx"` after importing "hypermd"
-- **for requirejs and AMD loaders**: add `"hypermd-xxx/index"` to your dependencies (where `index` may vary)
+- **for requirejs and AMD loaders**: add `"hypermd-xxx"` to your dependencies 
 - **for plain browser env**: add related HTML tags after HyperMD's
 
-Note that some plugins might require further configuring (they are marked with 🔧).
+Note:
+
+1. **Some plugins might require further configuring** (they are marked with 🔧).
+2. **For RequireJS**, don't forget to configure related packages' entry filename. *Example*:
+
+```js
+requirejs.config({ packages: [
+  { name: "hypermd-katex", main: "index.js" },
+  { name: "katex", main: "dist/katex.min.js" },
+]})
+```
+
+---------------
+
+## Plugin List
 
 | ⭐ | **Highly Recommended**  |
 |:----|:----|
 | 🧓 | **Support Plain Browser Env**:  You can even use it without module loader or requirejs |
 | 🔧 | **Need Configuring**: Please visit its homepage, or read its README. |
 
-## Math Formula
+### Math Formula
 
 - **[hypermd-katex](https://github.com/HyperMD/hypermd-katex)** 🧓⭐ -- Use KaTeX to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-katex/example/pbe-index.html)
 - **[hypermd-mathjax](https://github.com/HyperMD/hypermd-mathjax)** 🧓🔧 -- Use MathJax to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-mathjax/example/)
