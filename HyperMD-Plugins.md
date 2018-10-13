@@ -3,7 +3,7 @@ HyperMD Plugins (aka. PowerPacks)
 
 - [How to Use?](#how-to-use)
 - [**Plugin List**](#plugin-list)
-  - [Math Formula](#math-formula)
+  - [Math Renderer](#math-renderer) -- Render Math TeX formulas
 - [More...](#more)
 
 -----
@@ -37,9 +37,9 @@ requirejs.config({ packages: [
 | 🧓 | **Support Plain Browser Env**:  You can even use it without module loader or requirejs |
 | 🔧 | **Need Configuring**: Please visit its homepage, or read its README. |
 
-### Math Formula
+### Math Renderer
 
-- **[hypermd-katex](https://github.com/HyperMD/hypermd-katex)** 🧓⭐ -- Use KaTeX to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-katex/example/pbe-index.html)
+- **[hypermd-katex](https://github.com/HyperMD/hypermd-katex)** 🧓⭐ -- Use KaTeX to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-katex/example/)
 - **[hypermd-mathjax](https://github.com/HyperMD/hypermd-mathjax)** 🧓🔧 -- Use MathJax to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-mathjax/example/)
 
 ## More
