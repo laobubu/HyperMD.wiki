@@ -4,6 +4,7 @@ HyperMD Plugins (aka. PowerPacks)
 - [How to Use?](#how-to-use)
 - [**Plugin List**](#plugin-list)
   - [Math Renderer](#math-renderer) -- Render Math TeX formulas
+  - [Emoji](#emoji) -- Provide better emoji icon, dict and more.
 - [More...](#more)
 
 -----
@@ -41,6 +42,12 @@ requirejs.config({ packages: [
 
 - **[hypermd-katex](https://github.com/HyperMD/hypermd-katex)** 🧓⭐ -- Use KaTeX to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-katex/example/)
 - **[hypermd-mathjax](https://github.com/HyperMD/hypermd-mathjax)** 🧓🔧 -- Use MathJax to render TeX formulars. [(demo)](https://hypermd.github.io/hypermd-mathjax/example/)
+
+### Emoji
+
+- **[hypermd-emojione](https://github.com/HyperMD/hypermd-emojione)** 🧓 -- Use emojione to display and lookup emojis. [(demo)](https://hypermd.github.io/hypermd-emojione/example/)
+- **[hypermd-twemoji](https://github.com/HyperMD/hypermd-twemoji)** 🧓 -- Use twemoji to display emojis. [(demo)](https://hypermd.github.io/hypermd-twemoji/example/)
+
 
 ## More
 
