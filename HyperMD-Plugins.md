@@ -4,7 +4,8 @@ HyperMD Plugins (aka. PowerPacks)
 - [How to Use?](#how-to-use)
 - [**Plugin List**](#plugin-list)
   - [Math Renderer](#math-renderer) -- Render Math TeX formulas
-  - [Emoji](#emoji) -- Provide better emoji icon, dict and more.
+  - [Emoji](#emoji) -- Provide better emoji icon, dict and more
+  - [Code Renderer](#code-renderer) -- Turn code-blocks into diagrams, charts, debugger and more!
 - [More...](#more)
 
 -----
@@ -48,6 +49,10 @@ requirejs.config({ packages: [
 - **[hypermd-emojione](https://github.com/HyperMD/hypermd-emojione)** 🧓 -- Use emojione to display and lookup emojis. [(demo)](https://hypermd.github.io/hypermd-emojione/example/)
 - **[hypermd-twemoji](https://github.com/HyperMD/hypermd-twemoji)** 🧓 -- Use twemoji to display emojis. [(demo)](https://hypermd.github.io/hypermd-twemoji/example/)
 
+### Code Renderer
+
+- **[hypermd-mermaid](https://github.com/HyperMD/hypermd-mermaid)** 🧓🔧⭐ -- Use [mermaid](https://mermaidjs.github.io/) to render 'mermaid' code blocks into charts and diagrams! [(demo)](https://hypermd.github.io/hypermd-mermaid/example/)
+- **[hypermd-flowchart](https://github.com/HyperMD/hypermd-flowchart)** 🧓 -- Use [flowchart.js](https://flowchart.js.org/) to render 'flowchart' code blocks! [(demo)](https://hypermd.github.io/hypermd-flowchart/example/)
 
 ## More
 
